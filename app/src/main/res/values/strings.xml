@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="widget_description">Shows today\'s habit completion progress</string>
+    <string name="title_habits">My Daily Habits</string>
+    <string name="title_mood">Mood Journal</string>
+    <string name="title_settings">Settings</string>
+    <string name="btn_share">Share</string>
+    <string name="add_habit">Add habit</string>
+</resources>
